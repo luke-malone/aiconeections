@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Connections – chatbots for small businesses</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <span class="logo">AI&nbsp;Connections</span>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#demo" class="btn btn-small">Try the demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Customer service chatbots for small businesses</h1>
+        <p class="lead">
+          Big companies have 24/7 support teams. Small businesses usually don't.
+          AI Connections builds chatbots that answer customers' questions instantly,
+          using the business's own information, so smaller shops can keep up.
+        </p>
+        <a href="#demo" class="btn">See it in action</a>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="grid">
+          <div class="card">
+            <span class="step">1</span>
+            <h3>Tell us about your business</h3>
+            <p>Opening hours, delivery, returns, FAQs – we turn it into a knowledge base for your bot.</p>
+          </div>
+          <div class="card">
+            <span class="step">2</span>
+            <h3>We set up your bot</h3>
+            <p>Your bot gets its own name, greeting and tone of voice, and only answers from your information.</p>
+          </div>
+          <div class="card">
+            <span class="step">3</span>
+            <h3>Add one line to your site</h3>
+            <p>Paste a single script tag into your website and the chat button appears in the corner.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="container">
+        <h2>What the bot can do</h2>
+        <ul class="features">
+          <li><strong>Answers 24/7</strong> – customers get a reply straight away, even at 2am.</li>
+          <li><strong>Sticks to the facts</strong> – it's told to only use your information and to say when it doesn't know.</li>
+          <li><strong>Remembers the conversation</strong> – follow-up questions like "what about next day?" just work.</li>
+          <li><strong>Works on any website</strong> – plain JavaScript, no frameworks, so it fits WordPress, Wix or a custom site.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="demo" class="section">
+      <div class="container">
+        <h2>Try the demo</h2>
+        <p>
+          Click the chat button in the bottom-right corner to talk to the bot for
+          <strong>Northern Thread</strong>, a made-up Manchester clothing shop.
+          Try asking about delivery costs, returns or student discount.
+        </p>
+        <p class="note">
+          The demo needs the <a href="https://github.com/luke-malone/CHATBOTSERVER">chatbot server</a>
+          running locally – see the README for setup.
+        </p>
+        <pre class="code">&lt;script src="chat-widget.js"
+        data-server="https://your-server.com"
+        data-bot="northern-thread"
+        data-title="Northern Thread"&gt;&lt;/script&gt;</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      AI Connections · a student project by <a href="https://github.com/luke-malone">luke-malone</a>
+    </div>
+  </footer>
+
+  <script src="widget/chat-widget.js"
+          data-server="http://localhost:8080"
+          data-bot="northern-thread"
+          data-title="Northern Thread"
+          data-colour="#2f6fed"></script>
+</body>
+</html>

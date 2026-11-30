@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #1d1d1f;
+  background: #fff;
+  line-height: 1.6;
+}
+
+a { color: #2f6fed; }
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+/* nav */
+.nav { border-bottom: 1px solid #eceef3; background: #fff; position: sticky; top: 0; z-index: 10; }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+.logo { font-weight: 700; font-size: 20px; color: #2f6fed; }
+.nav nav { display: flex; gap: 20px; align-items: center; }
+.nav nav a { text-decoration: none; color: #1d1d1f; }
+
+/* buttons */
+.btn {
+  display: inline-block; background: #2f6fed; color: #fff !important; text-decoration: none;
+  padding: 12px 22px; border-radius: 8px; font-weight: 600;
+}
+.btn:hover { background: #1f57c9; }
+.btn-small { padding: 6px 14px; }
+
+/* hero */
+.hero { padding: 90px 0 70px; background: linear-gradient(180deg, #eef3ff, #fff); text-align: center; }
+.hero h1 { font-size: 42px; line-height: 1.2; margin: 0 0 18px; }
+.lead { font-size: 19px; color: #4a4d57; max-width: 640px; margin: 0 auto 28px; }
+
+/* sections */
+.section { padding: 60px 0; }
+.section.alt { background: #f6f7fb; }
+.section h2 { font-size: 30px; margin-top: 0; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.card { background: #fff; border: 1px solid #eceef3; border-radius: 12px; padding: 22px; }
+.card h3 { margin: 10px 0 6px; }
+.card p { margin: 0; color: #4a4d57; }
+.step {
+  display: inline-flex; width: 32px; height: 32px; border-radius: 50%;
+  background: #2f6fed; color: #fff; align-items: center; justify-content: center; font-weight: 700;
+}
+
+.features { padding-left: 20px; }
+.features li { margin-bottom: 10px; }
+
+.note { color: #6b6f7b; font-size: 14px; }
+.code {
+  background: #1d1f27; color: #e6e8ef; padding: 16px; border-radius: 8px;
+  overflow-x: auto; font-size: 14px;
+}
+
+.footer { border-top: 1px solid #eceef3; padding: 24px 0; color: #6b6f7b; font-size: 14px; text-align: center; }
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 30px; }
+  .nav nav a:not(.btn) { display: none; }
+}
